@@ -1,0 +1,58 @@
+[
+  {
+    "id": "user_001",
+    "name": "Priya Sharma",
+    "age": 26,
+    "salary": 55000,
+    "expenses": 30000,
+    "savings": 80000,
+    "goal": "house",
+    "expected_output": {
+      "health_score": 72,
+      "risk_level": "Moderate",
+      "sip": 9000
+    }
+  },
+  {
+    "id": "user_002",
+    "name": "Rahul Mehta",
+    "age": 34,
+    "salary": 120000,
+    "expenses": 70000,
+    "savings": 300000,
+    "goal": "retirement",
+    "expected_output": {
+      "health_score": 80,
+      "risk_level": "Moderate",
+      "sip": 21000
+    }
+  },
+  {
+    "id": "user_003",
+    "name": "Anjali Nair",
+    "age": 22,
+    "salary": 28000,
+    "expenses": 24000,
+    "savings": 5000,
+    "goal": "car",
+    "expected_output": {
+      "health_score": 30,
+      "risk_level": "Low",
+      "sip": 1500
+    }
+  },
+  {
+    "id": "user_004",
+    "name": "Vikram Patel",
+    "age": 45,
+    "salary": 200000,
+    "expenses": 90000,
+    "savings": 1500000,
+    "goal": "retirement",
+    "expected_output": {
+      "health_score": 88,
+      "risk_level": "Moderate",
+      "sip": 63000
+    }
+  }
+]

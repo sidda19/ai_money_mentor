@@ -1,0 +1,240 @@
+/* Dashboard.module.css */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Page header ──────────────────────────────────────── */
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  animation: fadeUp 0.4s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.pageTitle {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.pageSubtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.pageSubtitle strong { color: var(--gold-bright); }
+
+.profileChip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 8px 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.chipIcon { font-size: 14px; }
+
+/* ── Top grid ─────────────────────────────────────────── */
+.topGrid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ── AI Explanation ───────────────────────────────────── */
+.explanationCard {
+  background: linear-gradient(135deg, rgba(245, 200, 66, 0.06) 0%, rgba(13, 21, 40, 0) 60%),
+              var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  animation: fadeUp 0.5s 0.2s ease both;
+}
+.explanationHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.aiIcon {
+  width: 28px;
+  height: 28px;
+  background: var(--gold-bright);
+  color: #0a0f1e;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.explanationTitle {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.explanationText {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  border-left: 2px solid var(--gold-muted);
+  padding-left: 16px;
+}
+
+/* ── Tax card ─────────────────────────────────────────── */
+.taxCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  animation: fadeUp 0.5s 0.25s ease both;
+}
+.taxHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.taxTitle {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.taxBadge {
+  background: var(--green-glow);
+  border: 1px solid rgba(45, 212, 160, 0.2);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.taxList {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.taxItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  transition: background 0.2s;
+  cursor: default;
+}
+.taxItem:hover { background: var(--bg-card-hover); }
+
+.taxItemLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1;
+}
+.taxNum {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  padding-top: 2px;
+  flex-shrink: 0;
+}
+.taxItemBody {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.taxSection {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold-bright);
+  font-family: var(--font-mono);
+}
+.taxDetail {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.taxIcon {
+  font-size: 16px;
+  opacity: 0.5;
+  flex-shrink: 0;
+  padding-left: 12px;
+}
+
+/* ── Footer row ───────────────────────────────────────── */
+.footerRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  animation: fadeUp 0.5s 0.3s ease both;
+}
+.footerCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: border-color 0.2s, transform 0.2s;
+  cursor: default;
+}
+.footerCard:hover {
+  border-color: var(--border-gold);
+  transform: translateY(-2px);
+}
+.footerIcon {
+  font-size: 22px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+.footerCardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+.footerCardDesc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 900px) {
+  .topGrid {
+    grid-template-columns: 1fr;
+  }
+  .footerRow {
+    grid-template-columns: 1fr;
+  }
+  .pageHeader {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .taxBadge { display: none; }
+  .taxItem  { padding: 12px 8px; }
+}

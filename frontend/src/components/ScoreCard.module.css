@@ -1,0 +1,105 @@
+/* ScoreCard.module.css */
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  animation: fadeUp 0.5s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+.gaugeWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.gaugeSvg {
+  width: 200px;
+  height: 116px;
+}
+
+/* ── Metrics row ──────────────────────────────────────── */
+.metrics {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px;
+  background: var(--bg-input);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+.metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.metricLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.metricValue {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+}
+.metricDivider {
+  width: 1px;
+  height: 32px;
+  background: var(--border);
+}
+
+/* ── Segments ─────────────────────────────────────────── */
+.segments {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.seg {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.segBar {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.07);
+  transition: background 0.5s ease;
+}
+.segFilled {
+  box-shadow: 0 0 8px currentColor;
+}
+.segLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+}

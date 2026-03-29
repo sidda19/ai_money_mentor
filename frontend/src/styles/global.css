@@ -1,0 +1,123 @@
+/* ============================================================
+   global.css — AI Money Mentor Design System
+   Aesthetic: Dark luxury financial — deep navy, warm gold accents,
+   editorial typography, refined depth with subtle textures.
+   ============================================================ */
+
+/* ── Design Tokens ─────────────────────────────────────── */
+:root {
+  /* Core palette */
+  --bg-deep:      #070c1a;
+  --bg-surface:   #0d1528;
+  --bg-card:      #111d35;
+  --bg-card-hover:#152240;
+  --bg-input:     #0a1120;
+
+  /* Gold accent system */
+  --gold-bright:  #f5c842;
+  --gold-mid:     #d4a820;
+  --gold-muted:   #9a7615;
+  --gold-glow:    rgba(245, 200, 66, 0.15);
+
+  /* Semantic colours */
+  --green:        #2dd4a0;
+  --green-glow:   rgba(45, 212, 160, 0.12);
+  --red:          #f56565;
+  --blue-accent:  #4fa3f7;
+
+  /* Text */
+  --text-primary:   #eef2ff;
+  --text-secondary: #8899bb;
+  --text-muted:     #4a5a7a;
+  --text-gold:      #f5c842;
+
+  /* Borders */
+  --border:       rgba(255, 255, 255, 0.06);
+  --border-gold:  rgba(245, 200, 66, 0.25);
+  --border-focus: rgba(245, 200, 66, 0.6);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+
+  /* Spacing */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  28px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.4), 0 1px 0 rgba(255,255,255,0.04) inset;
+  --shadow-gold: 0 0 40px rgba(245, 200, 66, 0.12);
+  --shadow-btn:  0 8px 24px rgba(245, 200, 66, 0.25);
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  /* Subtle noise grain texture */
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(245, 200, 66, 0.06) 0%, transparent 60%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* ── Typography ────────────────────────────────────────── */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+p { color: var(--text-secondary); }
+
+/* ── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb {
+  background: var(--bg-card);
+  border-radius: 3px;
+}
+
+/* ── Utility ────────────────────────────────────────────── */
+.mono { font-family: var(--font-mono); }
+
+/* Keyframe animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 200, 66, 0.3); }
+  50%       { box-shadow: 0 0 0 10px rgba(245, 200, 66, 0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes countUp {
+  from { opacity: 0; transform: scale(0.8); }
+  to   { opacity: 1; transform: scale(1); }
+}
